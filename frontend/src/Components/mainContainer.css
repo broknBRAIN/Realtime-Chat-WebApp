@@ -7,17 +7,57 @@
     display : flex;
 
     /* rounded corners */
-    border-radius: 100px;
+    border-radius: 20px;
 }
 
 .sidebar-container{
-    background-color: red;
+    /* rounded corners */
+    border: 2px solid red;
+    border-radius: 20px;
 
     /* flex growth to set the area */
     flex: 0.3;
+    display: flex;
+    flex-direction: column; /* by default is it row wise */
 }
 
 .workarea-container{
-    background-color: black;
+    /* rounded corners */
+    border: 2px solid black;
+    border-radius: 20px;
     flex: 0.7;
+}
+
+.sb-header{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 5px;/* up-down right-left */
+    margin : 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sb-search{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 5px;/* up-down right-left */
+    margin : 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box{
+    outline-width: 0;
+    border: none;
+    margin-left: 10px;
+    font-size: 1.25rem;
+}
+
+.sb-conversation{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 5px;/* up-down right-left */
+    margin : 10px;
+    flex: 1; /* now this occupies the reamining area left all by himself */
+            /* to do this we need to make sideBar-container a flex as well */
 }
