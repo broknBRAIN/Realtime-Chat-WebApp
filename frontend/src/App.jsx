@@ -1,11 +1,12 @@
 import './App.css'
+import MainContainer from './Components/MainContainer'
 
 function App() {
 
   return (
-    <>
-      testing
-    </>
+    <div className="App">
+      <MainContainer />
+    </div>
   )
 }
 
